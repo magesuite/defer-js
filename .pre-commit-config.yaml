@@ -4,7 +4,6 @@
 
 ---
 fail_fast: false
-exclude: ^Test/Unit/Service/assets/
 
 repos:
 - repo: https://github.com/pre-commit/pre-commit-hooks
